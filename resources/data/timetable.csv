@@ -6,3 +6,14 @@ id,day,start,end,code,name,type,building,room
 5,Tuesday,9:00,11:00,COMP2860,Beyond The Core,Lecture,Chemistry,LTA (2.15)
 6,Wednesday,14:00,17:00,SPORT01,Uni Rugby Away Match,Sport,Sports Park Weetwood,Pitch 1
 7,Tuesday,11:00,13:00,COMP2870,Theoretical Foundations Of Computer Science,Lab,Fourman,O and P Cluster (8.49)
+8,Wednesday,15:00,17:00,COMP2850,Software Engineering,Lab,William Bragg,UG Lab (2.05)
+9,Monday,13:00,14:00,COMP2850,Software Engineering,Tutorial,William Bragg,SR (2.37)
+10,Monday,18:00,20:00,SPORT02,Uni Rugby Training,Sport,Sports Park Weetwood,Pitch 2
+11,Tuesday,17:00,19:00,SPORT02,Uni Rugby Training,Sport,Sports Park Weetwood,Pitch 2
+12,Thursday,18:00,20:00,SPORT02,Uni Rugby Training,Sport,Sports Park Weetwood,Pitch 2
+13,Friday,7:00,8:30,SPORT03,Strength And Conditioning,Sport,The Edge,Gym
+14,Thursday,14:00,15:00,COMP2860,Beyond The Core Group Project Meeting,Meeting,William Bragg,
+15,Tuesday,16:00,18:00,COMP2870,Theoretical Foundations Of Computer Science,Seminar,Roger Stevens,LT 20 (8.20)
+16,Thursday,18:00,20:00,COMP2850,Software Engineering Guest Lecture,Lecture,Esther Simpson,LT (1.01)
+17,Sunday,10:00,11:00,SPORT03,Recovery Session,Sport,The Edge,
+18,Friday,11:00,12:00,COMP2860,Beyond The Core,Tutorial,Michael Sadler,SR (LG.15)
