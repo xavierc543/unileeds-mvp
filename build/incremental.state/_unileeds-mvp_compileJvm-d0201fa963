@@ -121,11 +121,11 @@
         "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/org/unbescape/unbescape/1.1.6.RELEASE/unbescape-1.1.6.RELEASE.jar": "size 173935 mtime 2026-12-03T15:26:42.03685676Z mode 420 owner codespace group codespace",
         "/workspaces/unileeds-mvp/resources/application.yaml": "size 210 mtime 2026-12-03T15:24:21.698861487Z",
         "/workspaces/unileeds-mvp/resources/logback.xml": "size 425 mtime 2026-12-03T15:24:21.698861487Z",
-        "/workspaces/unileeds-mvp/resources/pebble-index.html": "size 525 mtime 2026-12-03T15:37:09.130835635Z",
         "/workspaces/unileeds-mvp/resources/static/index.html": "size 73 mtime 2026-12-03T15:24:21.699861487Z",
+        "/workspaces/unileeds-mvp/resources/templates/pebble-index.html": "size 525 mtime 2026-12-03T15:37:09.130835635Z",
         "/workspaces/unileeds-mvp/src/Pebble.kt": "size 329 mtime 2026-12-03T15:24:21.699861487Z",
         "/workspaces/unileeds-mvp/src/PebbleUser.kt": "size 175 mtime 2026-12-03T15:24:21.699861487Z",
-        "/workspaces/unileeds-mvp/src/Routing.kt": "size 466 mtime 2026-12-03T15:48:47.629812106Z",
+        "/workspaces/unileeds-mvp/src/Routing.kt": "size 466 mtime 2026-12-03T15:52:26.068804747Z",
         "/workspaces/unileeds-mvp/src/StatusPages.kt": "size 386 mtime 2026-12-03T15:24:21.700861487Z",
         "/workspaces/unileeds-mvp/src/main.kt": "size 102 mtime 2026-12-03T15:24:21.700861487Z"
     },
@@ -145,10 +145,10 @@
         "/workspaces/unileeds-mvp/build/artifacts/CompiledJvmArtifact/unileeds-mvpjvm/kotlin-output/uk/ac/leeds/RoutingKt.class": "size 2356 mtime 2026-12-03T15:48:06.659813486Z",
         "/workspaces/unileeds-mvp/build/artifacts/CompiledJvmArtifact/unileeds-mvpjvm/kotlin-output/uk/ac/leeds/StatusPagesKt$configureStatusPages$1$1.class": "size 4024 mtime 2026-12-03T15:48:06.660813486Z",
         "/workspaces/unileeds-mvp/build/artifacts/CompiledJvmArtifact/unileeds-mvpjvm/kotlin-output/uk/ac/leeds/StatusPagesKt.class": "size 3191 mtime 2026-12-03T15:48:06.660813486Z",
-        "/workspaces/unileeds-mvp/build/artifacts/CompiledJvmArtifact/unileeds-mvpjvm/resources-output/application.yaml": "size 210 mtime 2026-12-03T15:49:40.012810341Z",
-        "/workspaces/unileeds-mvp/build/artifacts/CompiledJvmArtifact/unileeds-mvpjvm/resources-output/logback.xml": "size 425 mtime 2026-12-03T15:49:40.012810341Z",
-        "/workspaces/unileeds-mvp/build/artifacts/CompiledJvmArtifact/unileeds-mvpjvm/resources-output/pebble-index.html": "size 525 mtime 2026-12-03T15:49:40.013810341Z",
-        "/workspaces/unileeds-mvp/build/artifacts/CompiledJvmArtifact/unileeds-mvpjvm/resources-output/static/index.html": "size 73 mtime 2026-12-03T15:49:40.012810341Z"
+        "/workspaces/unileeds-mvp/build/artifacts/CompiledJvmArtifact/unileeds-mvpjvm/resources-output/application.yaml": "size 210 mtime 2026-12-03T15:52:50.394803928Z",
+        "/workspaces/unileeds-mvp/build/artifacts/CompiledJvmArtifact/unileeds-mvpjvm/resources-output/logback.xml": "size 425 mtime 2026-12-03T15:52:50.397803928Z",
+        "/workspaces/unileeds-mvp/build/artifacts/CompiledJvmArtifact/unileeds-mvpjvm/resources-output/static/index.html": "size 73 mtime 2026-12-03T15:52:50.396803928Z",
+        "/workspaces/unileeds-mvp/build/artifacts/CompiledJvmArtifact/unileeds-mvpjvm/resources-output/templates/pebble-index.html": "size 525 mtime 2026-12-03T15:52:50.395803928Z"
     },
     "excludedOutputFiles": [],
     "dynamicInputs": {}
