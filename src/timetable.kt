@@ -1,23 +1,51 @@
 package uk.ac.leeds
 
 data class ClassSession(
-     id
-     day
-     start
-     end
-     code
-     name
-     type
-     building
-     room: String
-)
+    val id: String,
+    val day: String,
+    val start: String,
+    val end: String,
+    val code: String,
+    val name: String,
+    val type: String,
+    val building: String,
+    val room: String
+)   {
+    val openingHours: String
+        get() = "$day, $start – $end"
 
-fun ReadRow(rows: String): ClassSession?{
-     row = rows.split(",").map {it.trim()}
+    val description: String
+        get() = "$code ($type) in $building, Room $room."
+}
+
+fun getAllClasses(filepath: String = "/data/timetable.csv"): List<ClassSession>?{
+    val file = object {}.javaClass.getResourceAsStream(filepath)
+    if (file == null){
+        return emptyList()
+    }
+    val lines = file.bufferedReader().readLines()  
+    val classes = mutableListOf<ClassSession>()
+
+    for (line in lines.drop(1)){
+        if (line.isBlank()){
+            continue
+        }
+
+        val session = ReadRow(line)
+
+        if (session != null) {
+            classes.add(session)
+        }
+    }
+    return classes
+}
+
+fun readRow(rows: String): ClassSession?{
+    val row = rows.split(",").map {it.trim()}
     if (row.size < 9){    
         return null
     }
-    if (row[0].isblank()){
+    if (row[0].isBlank()){
         return null
     }
     
@@ -34,3 +62,19 @@ fun ReadRow(rows: String): ClassSession?{
     )
 }
 
+fun getClassesForDay(classes: List<ClassSession>, day: String?): List<ClassSession> {
+    if (day == null || day.isBlank() || day.equals("All", ignoreCase = true)) {
+        return classes
+    }
+
+    val matchingClasses = mutableListOf<ClassSession>()
+    val cleanDay = day.trim()
+
+    for (session in classes) {
+        if (session.day.equals(cleanDay, ignoreCase = true)) {
+            matchingClasses.add(session)
+        }
+    }
+
+    return matchingClasses
+}
