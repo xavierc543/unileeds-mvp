@@ -1,0 +1,15 @@
+id,name,type,building,openingHours,description,image
+edward-boyle-library,Edward Boyle Library,Library,Central campus next to the Roger Stevens Building,Open 24 hours in term time,Main science and social science library with silent floors and computer clusters.,edward-boyle-library.jpg
+parkinson-building,Parkinson Building,Building,Woodhouse Lane entrance to campus,08:00-18:00,Landmark building with the clock tower. Home to Parkinson Court and the Brotherton Library entrance.,parkinson-building.jpg
+laidlaw-library,Laidlaw Library,Library,Woodhouse Lane opposite the Parkinson Building,08:00-00:00,Undergraduate library with group study rooms and a ground floor cafe.,
+brotherton-library,Brotherton Library,Library,Inside the Parkinson Building,09:00-21:00,Arts and humanities library with a round reading room.,
+michael-sadler,Michael Sadler Building,Building,Central campus near the Parkinson Building,08:00-18:00,Arts teaching building with the Rupert Beckett Lecture Theatre.,
+worsley,Worsley Building,Building,South campus near the Leeds General Infirmary,08:00-20:00,Medicine and health building with lecture theatres and seminar rooms.,
+william-bragg,William Bragg Building,Building,Woodhouse Lane at the north end of campus,08:00-20:00,Engineering and physical sciences building with undergraduate computing labs.,
+chemistry,Chemistry Building,Building,Central campus near the Students' Union,08:00-18:00,Teaching and research building with large lecture theatres.,
+fourman,Fourman,Cluster,Central campus,08:00-20:00,Teaching space with the O and P computer clusters.,
+roger-stevens,Roger Stevens Building,Building,Central campus beside the Edward Boyle Library,08:00-19:00,Large lecture theatre block.,
+esther-simpson,Esther Simpson Building,Building,West campus near the Business School,08:00-20:00,Modern teaching building with lecture theatres and informal study space.,
+the-edge,The Edge,Sports,West campus on Willow Terrace Road,06:30-22:00,University sports centre with a gym and swimming pool.,
+sports-park-weetwood,Sports Park Weetwood,Sports,Off campus in Weetwood about four miles north,,Outdoor pitches used for university rugby and football fixtures.,
+leeds-university-union,Leeds University Union,Building,Central campus on Lifton Place,08:00-23:00,Students' union with shops and food outlets and study space.,
