@@ -1,0 +1,33 @@
+/* ---- Design tokens: 4-colour palette (replace with your final Coolors picks) ---- */
+:root {
+  --c-bg: #F7F5F0;      /* off-white */
+  --c-text: #14110F;    /* near-black */
+  --c-accent1: #00594F; /* accent 1 */
+  --c-accent2: #F2A900; /* accent 2 */
+}
+
+body { background: var(--c-bg); color: var(--c-text); font-family: 'Inter', system-ui, sans-serif; }
+a { color: var(--c-accent1); }
+
+.navbar, .navbar-menu { background: var(--c-text); }
+.navbar-item, .navbar-link { color: var(--c-bg); }
+a.navbar-item:hover, a.navbar-item.is-active, a.navbar-item:focus-visible {
+  background: var(--c-accent1); color: #fff;
+}
+.navbar-burger { color: var(--c-bg); }
+.navbar-burger:hover { background: var(--c-accent1); }
+
+.button.is-accent { background: var(--c-accent2); color: var(--c-text); border: none; font-weight: 600; }
+.button.is-accent:hover { filter: brightness(0.95); }
+.tag.is-place-type { background: var(--c-accent1); color: #fff; }
+
+.footer { background: var(--c-text); color: var(--c-bg); }
+.footer a { color: var(--c-accent2); }
+.footer strong { color: var(--c-bg); }
+
+a:focus-visible, button:focus-visible, .navbar-burger:focus-visible {
+  outline: 3px solid var(--c-accent2); outline-offset: 2px;
+}
+
+.skip-link { position: absolute; left: -999px; top: 0; background: var(--c-accent2); color: var(--c-text); padding: .5rem 1rem; z-index: 100; }
+.skip-link:focus { left: 0; }
