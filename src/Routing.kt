@@ -9,9 +9,25 @@ import io.ktor.server.routing.*
 fun Application.configureRouting() {
     routing {
         get("/") {
-            val sampleUser = PebbleUser(1, "Xavier")
-            call.respond(PebbleContent("pebble-index.html", mapOf("user" to sampleUser)))
+            val day = call.request.queryParameters["day"] ?: "All"
+            val classes = getClassesForDay(getAllClasses(), day)
+
+            call.respond(
+                PebbleContent(
+                    "pebble-index.html",
+                    mapOf(
+                        "classes" to classes,
+                        "selectedDay" to day,
+                        "active" to "home"
+                    )
+                )
+            )
         }
+
+        detailRoutes { id ->
+            getAllClasses().find { it.id == id }
+        }
+
         staticResources("/static", "static")
     }
 }
