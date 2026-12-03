@@ -68,7 +68,7 @@ class InputValidatorTest {
     fun `very long invalid value is shortened before it is echoed back`() {
         val result = InputValidator.parseType("x".repeat(500))
         assertTrue(result is ParamResult.Invalid)
-        assertEquals(InputValidator.MAX_QUERY_LENGTH, (result as ParamResult.Invalid).raw.length)
+        assertEquals(InputValidator.MAX_QUERY_LENGTH, result.raw.length)
     }
 
     // ---------- parseId ----------
@@ -95,7 +95,7 @@ class InputValidatorTest {
         assertNull(InputValidator.warningFor("day", ParamResult.Valid("Monday")))
         val warning = InputValidator.warningFor("day", ParamResult.Invalid("Funday"))
         assertNotNull(warning)
-        assertTrue(warning!!.contains("Funday"))
+        assertTrue(warning.contains("Funday"))
         assertTrue(warning.contains("day"))
     }
 
@@ -277,7 +277,7 @@ class InputValidatorTest {
     fun `every row in the real timetable csv is valid`() {
         val resource = InputValidatorTest::class.java.getResource("/data/timetable.csv")
         assertNotNull(resource, "resources/data/timetable.csv was not found on the classpath")
-        val report = InputValidator.checkCsv(resource!!.readText().lines())
+        val report = InputValidator.checkCsv(resource.readText().lines())
         assertTrue(report.errors.isEmpty(), "bad rows in timetable.csv: ${report.errors}")
         assertTrue(report.validRows.size >= 18, "expected at least 18 sessions")
     }
