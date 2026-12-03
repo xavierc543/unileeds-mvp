@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/org/apache/httpcomponents/client5/httpclient5/5.6.4/httpclient5-5.6.4.jar"
+    ],
+    "inputFilesState": {
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/org/apache/httpcomponents/client5/httpclient5/5.6.4/httpclient5-5.6.4.jar": "size 1057058 mtime 2026-12-03T15:26:42.340856749Z mode 420 owner codespace group codespace"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/httpclient5-5.6.4.jar-e16354a8b7dac1b9630c72fc45399e239931167b42670eedb83f575a2c82e2da-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/httpclient5-5.6.4.jar-e16354a8b7dac1b9630c72fc45399e239931167b42670eedb83f575a2c82e2da-2.4.20.abi": "size 191837 mtime 2026-12-03T15:26:55.558856304Z mode 438 owner codespace group codespace"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

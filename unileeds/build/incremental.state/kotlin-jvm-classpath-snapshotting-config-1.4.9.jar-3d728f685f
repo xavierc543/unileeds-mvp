@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/com/typesafe/config/1.4.9/config-1.4.9.jar"
+    ],
+    "inputFilesState": {
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/com/typesafe/config/1.4.9/config-1.4.9.jar": "size 297970 mtime 2026-12-03T15:26:42.02785676Z mode 420 owner codespace group codespace"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/config-1.4.9.jar-b8c1d20febd871ff93cd42bf6176f17681e4b59767485b436171ffa917d02005-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/config-1.4.9.jar-b8c1d20febd871ff93cd42bf6176f17681e4b59767485b436171ffa917d02005-2.4.20.abi": "size 49074 mtime 2026-12-03T15:26:43.933856696Z mode 438 owner codespace group codespace"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

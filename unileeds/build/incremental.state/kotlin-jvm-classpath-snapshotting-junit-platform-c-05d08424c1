@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/org/junit/platform/junit-platform-commons/1.10.1/junit-platform-commons-1.10.1.jar"
+    ],
+    "inputFilesState": {
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/org/junit/platform/junit-platform-commons/1.10.1/junit-platform-commons-1.10.1.jar": "size 106265 mtime 2026-12-03T15:26:41.485856778Z mode 420 owner codespace group codespace"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/junit-platform-commons-1.10.1.jar-2e858f6049ece905dbcd889304e3e01f65c394e24a68f5dee4998c7631988f85-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/junit-platform-commons-1.10.1.jar-2e858f6049ece905dbcd889304e3e01f65c394e24a68f5dee4998c7631988f85-2.4.20.abi": "size 11725 mtime 2026-12-03T15:26:55.268856314Z mode 438 owner codespace group codespace"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/io/ktor/ktor-websocket-serialization-jvm/3.6.0/ktor-websocket-serialization-jvm-3.6.0.jar"
+    ],
+    "inputFilesState": {
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/io/ktor/ktor-websocket-serialization-jvm/3.6.0/ktor-websocket-serialization-jvm-3.6.0.jar": "size 7268 mtime 2026-12-03T15:26:41.897856764Z mode 420 owner codespace group codespace"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/ktor-websocket-serialization-jvm-3.6.0.jar-526615b7923a3b5fcbf9744ebf0bd5b6f5ce56f71bb63191f57dc6fe658c3a0d-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/ktor-websocket-serialization-jvm-3.6.0.jar-526615b7923a3b5fcbf9744ebf0bd5b6f5ce56f71bb63191f57dc6fe658c3a0d-2.4.20.abi": "size 765 mtime 2026-12-03T15:26:55.589856303Z mode 438 owner codespace group codespace"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

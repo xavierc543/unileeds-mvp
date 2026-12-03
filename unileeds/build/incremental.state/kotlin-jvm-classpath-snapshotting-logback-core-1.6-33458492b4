@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/ch/qos/logback/logback-core/1.6.3/logback-core-1.6.3.jar"
+    ],
+    "inputFilesState": {
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/ch/qos/logback/logback-core/1.6.3/logback-core-1.6.3.jar": "size 650132 mtime 2026-12-03T15:26:41.71985677Z mode 420 owner codespace group codespace"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/logback-core-1.6.3.jar-25c70b25decb279791e144e4fb833989a88e73796a431bc6e8ba827456ac5201-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/logback-core-1.6.3.jar-25c70b25decb279791e144e4fb833989a88e73796a431bc6e8ba827456ac5201-2.4.20.abi": "size 146301 mtime 2026-12-03T15:26:43.746856702Z mode 438 owner codespace group codespace"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/io/ktor/ktor-events-jvm/3.6.0/ktor-events-jvm-3.6.0.jar"
+    ],
+    "inputFilesState": {
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/io/ktor/ktor-events-jvm/3.6.0/ktor-events-jvm-3.6.0.jar": "size 6397 mtime 2026-12-03T15:26:41.394856781Z mode 420 owner codespace group codespace"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/ktor-events-jvm-3.6.0.jar-710f75fea27c7826a2a531797985eef531a9e250515a9c0134748ea3cea8887d-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/ktor-events-jvm-3.6.0.jar-710f75fea27c7826a2a531797985eef531a9e250515a9c0134748ea3cea8887d-2.4.20.abi": "size 922 mtime 2026-12-03T15:26:45.828856632Z mode 438 owner codespace group codespace"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

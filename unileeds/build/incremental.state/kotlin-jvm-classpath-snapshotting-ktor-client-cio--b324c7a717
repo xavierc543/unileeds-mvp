@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/io/ktor/ktor-client-cio-jvm/3.6.0/ktor-client-cio-jvm-3.6.0.jar"
+    ],
+    "inputFilesState": {
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/io/ktor/ktor-client-cio-jvm/3.6.0/ktor-client-cio-jvm-3.6.0.jar": "size 138646 mtime 2026-12-03T15:26:41.580856775Z mode 420 owner codespace group codespace"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/ktor-client-cio-jvm-3.6.0.jar-9651aac96dacd7a2a3145124dc70b34528d284a5506980a3d6643667a017b741-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/ktor-client-cio-jvm-3.6.0.jar-9651aac96dacd7a2a3145124dc70b34528d284a5506980a3d6643667a017b741-2.4.20.abi": "size 10975 mtime 2026-12-03T15:26:55.39885631Z mode 438 owner codespace group codespace"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

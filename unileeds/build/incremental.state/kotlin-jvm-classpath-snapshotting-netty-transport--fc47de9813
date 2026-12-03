@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/io/netty/netty-transport-classes-epoll/4.2.17.Final/netty-transport-classes-epoll-4.2.17.Final.jar"
+    ],
+    "inputFilesState": {
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/io/netty/netty-transport-classes-epoll/4.2.17.Final/netty-transport-classes-epoll-4.2.17.Final.jar": "size 159936 mtime 2026-12-03T15:26:41.702856771Z mode 420 owner codespace group codespace"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/netty-transport-classes-epoll-4.2.17.Final.jar-7ba3d3983c223e4199c3f5be8852cc6c44776c1e1dfcfc73fb9e24f2bc187d03-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/netty-transport-classes-epoll-4.2.17.Final.jar-7ba3d3983c223e4199c3f5be8852cc6c44776c1e1dfcfc73fb9e24f2bc187d03-2.4.20.abi": "size 21535 mtime 2026-12-03T15:26:46.334856615Z mode 438 owner codespace group codespace"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/io/netty/netty-transport-native-kqueue/4.2.17.Final/netty-transport-native-kqueue-4.2.17.Final.jar"
+    ],
+    "inputFilesState": {
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/io/netty/netty-transport-native-kqueue/4.2.17.Final/netty-transport-native-kqueue-4.2.17.Final.jar": "size 6879 mtime 2026-12-03T15:26:41.679856772Z mode 420 owner codespace group codespace"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/netty-transport-native-kqueue-4.2.17.Final.jar-2abe89d897cb916828851ca226bef7e623b3d38ea749e0343f733dcfe17322c1-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/netty-transport-native-kqueue-4.2.17.Final.jar-2abe89d897cb916828851ca226bef7e623b3d38ea749e0343f733dcfe17322c1-2.4.20.abi": "size 4 mtime 2026-12-03T15:26:44.432856679Z mode 438 owner codespace group codespace"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

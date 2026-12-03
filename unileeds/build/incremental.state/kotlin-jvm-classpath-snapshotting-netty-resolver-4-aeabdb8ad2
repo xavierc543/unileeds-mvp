@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/io/netty/netty-resolver/4.2.17.Final/netty-resolver-4.2.17.Final.jar"
+    ],
+    "inputFilesState": {
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/io/netty/netty-resolver/4.2.17.Final/netty-resolver-4.2.17.Final.jar": "size 32977 mtime 2026-12-03T15:26:42.199856754Z mode 420 owner codespace group codespace"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/netty-resolver-4.2.17.Final.jar-c0fb8a8c50a09c7d6e6025daae9b40061d2731f9be5a41ea2e2ecfe9f78d7226-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/netty-resolver-4.2.17.Final.jar-c0fb8a8c50a09c7d6e6025daae9b40061d2731f9be5a41ea2e2ecfe9f78d7226-2.4.20.abi": "size 5819 mtime 2026-12-03T15:26:46.132856622Z mode 438 owner codespace group codespace"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

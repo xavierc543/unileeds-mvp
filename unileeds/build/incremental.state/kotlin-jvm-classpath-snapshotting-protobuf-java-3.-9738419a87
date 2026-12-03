@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/com/google/protobuf/protobuf-java/3.25.9/protobuf-java-3.25.9.jar"
+    ],
+    "inputFilesState": {
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/com/google/protobuf/protobuf-java/3.25.9/protobuf-java-3.25.9.jar": "size 1876598 mtime 2026-12-03T15:26:42.061856759Z mode 420 owner codespace group codespace"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/protobuf-java-3.25.9.jar-a43e15441e2be55a77a88c7c10ab6a4f11867d45b6f87e2bf267b952e1b7ef1d-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/protobuf-java-3.25.9.jar-a43e15441e2be55a77a88c7c10ab6a4f11867d45b6f87e2bf267b952e1b7ef1d-2.4.20.abi": "size 217194 mtime 2026-12-03T15:26:46.647856604Z mode 438 owner codespace group codespace"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

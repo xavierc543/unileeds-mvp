@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/io/netty/netty-codec-http/4.2.17.Final/netty-codec-http-4.2.17.Final.jar"
+    ],
+    "inputFilesState": {
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/io/netty/netty-codec-http/4.2.17.Final/netty-codec-http-4.2.17.Final.jar": "size 679207 mtime 2026-12-03T15:26:41.796856768Z mode 420 owner codespace group codespace"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/netty-codec-http-4.2.17.Final.jar-11d3305928f01d47c0c4e5122cab445def841433861bf53a22f5983632b44ae9-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/netty-codec-http-4.2.17.Final.jar-11d3305928f01d47c0c4e5122cab445def841433861bf53a22f5983632b44ae9-2.4.20.abi": "size 130179 mtime 2026-12-03T15:26:46.256856617Z mode 438 owner codespace group codespace"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

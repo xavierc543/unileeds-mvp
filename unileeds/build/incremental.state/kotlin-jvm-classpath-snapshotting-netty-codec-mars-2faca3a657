@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/io/netty/netty-codec-marshalling/4.2.17.Final/netty-codec-marshalling-4.2.17.Final.jar"
+    ],
+    "inputFilesState": {
+        "/home/codespace/.cache/JetBrains/Kotlin/.m2.cache/io/netty/netty-codec-marshalling/4.2.17.Final/netty-codec-marshalling-4.2.17.Final.jar": "size 20378 mtime 2026-12-03T15:26:42.074856758Z mode 420 owner codespace group codespace"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/netty-codec-marshalling-4.2.17.Final.jar-f4cee0ef68ebaf6f7147f6835448cfbd0bd7d32ad231c981c98a629a7ee1c403-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "/workspaces/unileeds-mvp/unileeds/build/ic-cache/classpath-snapshots/netty-codec-marshalling-4.2.17.Final.jar-f4cee0ef68ebaf6f7147f6835448cfbd0bd7d32ad231c981c98a629a7ee1c403-2.4.20.abi": "size 5684 mtime 2026-12-03T15:26:46.099856623Z mode 438 owner codespace group codespace"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}
