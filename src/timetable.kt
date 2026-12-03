@@ -9,8 +9,9 @@ data class ClassSession(
     val name: String,
     val type: String,
     val building: String,
-    val room: String
-)   {
+    val room: String,
+    val image: String = ""
+) {
     val openingHours: String
         get() = "$day, $start – $end"
 
@@ -18,20 +19,20 @@ data class ClassSession(
         get() = "$code ($type) in $building, Room $room."
 }
 
-fun getAllClasses(filepath: String = "/data/timetable.csv"): List<ClassSession>?{
+fun getAllClasses(filepath: String = "/data/timetable.csv"): List<ClassSession> {
     val file = object {}.javaClass.getResourceAsStream(filepath)
-    if (file == null){
+    if (file == null) {
         return emptyList()
     }
-    val lines = file.bufferedReader().readLines()  
+    val lines = file.bufferedReader().readLines()
     val classes = mutableListOf<ClassSession>()
 
-    for (line in lines.drop(1)){
-        if (line.isBlank()){
+    for (line in lines.drop(1)) {
+        if (line.isBlank()) {
             continue
         }
 
-        val session = ReadRow(line)
+        val session = readRow(line)
 
         if (session != null) {
             classes.add(session)
@@ -40,15 +41,15 @@ fun getAllClasses(filepath: String = "/data/timetable.csv"): List<ClassSession>?
     return classes
 }
 
-fun readRow(rows: String): ClassSession?{
-    val row = rows.split(",").map {it.trim()}
-    if (row.size < 9){    
+fun readRow(line: String): ClassSession? {
+    val row = line.split(",").map { it.trim() }
+    if (row.size < 9) {
         return null
     }
-    if (row[0].isBlank()){
+    if (row[0].isBlank()) {
         return null
     }
-    
+
     return ClassSession(
         id = row[0],
         day = row[1],
