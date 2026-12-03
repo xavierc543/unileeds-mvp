@@ -1,0 +1,8 @@
+id,day,start,end,code,name,type,building,room
+1,Thursday,11:00,13:00,COMP2860,Beyond The Core,Lecture,Michael Sadler,RBLT (LG.X04)
+2,Friday,9:00,11:00,COMP2850,Software Engineering,Lab,Worsley,SR (9.60)
+3,Monday,9:00,11:00,COMP2850,Software Engineering,Lecture,William Bragg,UG Lab (2.05)
+4,Monday,11:00,13:00,COMP2870,Theoretical Foundations Of Computer Science,Lecture,Worsley,LT (7.35)
+5,Tuesday,9:00,11:00,COMP2860,Beyond The Core,Lecture,Chemistry,LTA (2.15)
+6,Wednesday,14:00,17:00,SPORT01,Uni Rugby Away Match,Sport,Sports Park Weetwood,Pitch 1
+7,Tuesday,11:00,13:00,COMP2870,Theoretical Foundations Of Computer Science,Lab,Fourman,O and P Cluster (8.49)
