@@ -1,18 +1,43 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>UniLeeds</title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
-</head>
-<body>
-  <section class="section">
-    <div class="container">
-      <h1 class="title">Hello, {{user.name}}</h1>
-      <p class="subtitle">Welcome to UniLeeds</p>
-      <button class="button is-primary">Test Button</button>
-    </div>
-  </section>
-</body>
-</html>
+{% extends "base.html" %}
+
+{% block title %}Timetable - UniLeeds{% endblock %}
+
+{% block content %}
+<h1 class="title">Timetable</h1>
+
+<div class="buttons mb-4">
+  <a href="/?day=All" class="button {% if selectedDay == 'All' %}is-link{% else %}is-light{% endif %}">All</a>
+  <a href="/?day=Monday" class="button {% if selectedDay == 'Monday' %}is-link{% else %}is-light{% endif %}">Monday</a>
+  <a href="/?day=Tuesday" class="button {% if selectedDay == 'Tuesday' %}is-link{% else %}is-light{% endif %}">Tuesday</a>
+  <a href="/?day=Wednesday" class="button {% if selectedDay == 'Wednesday' %}is-link{% else %}is-light{% endif %}">Wednesday</a>
+  <a href="/?day=Thursday" class="button {% if selectedDay == 'Thursday' %}is-link{% else %}is-light{% endif %}">Thursday</a>
+  <a href="/?day=Friday" class="button {% if selectedDay == 'Friday' %}is-link{% else %}is-light{% endif %}">Friday</a>
+</div>
+
+{% if classes is empty %}
+  <p>No classes on {{ selectedDay }}.</p>
+{% else %}
+  <table class="table is-fullwidth is-striped is-hoverable">
+    <thead>
+      <tr>
+        <th>Day</th>
+        <th>Time</th>
+        <th>Module</th>
+        <th>Type</th>
+        <th>Room</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for session in classes %}
+      <tr>
+        <td>{{ session.day }}</td>
+        <td>{{ session.start }} - {{ session.end }}</td>
+        <td><a href="/item/{{ session.id }}">{{ session.code }} - {{ session.name }}</a></td>
+        <td>{{ session.type }}</td>
+        <td>{{ session.building }}, {{ session.room }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+{% endif %}
+{% endblock %}

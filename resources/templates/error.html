@@ -1,35 +1,20 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ code }} {{ heading }} &ndash; UniLeeds</title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
-</head>
-<body>
-  <nav class="navbar is-dark" role="navigation" aria-label="main navigation">
-    <div class="navbar-brand">
-      <a class="navbar-item has-text-weight-bold" href="/">UniLeeds</a>
-    </div>
-  </nav>
+{% extends "base.html" %}
 
-  <main class="section">
-    <div class="container">
-      <div class="columns is-centered">
-        <div class="column is-8-tablet is-6-desktop">
-          <article class="message {% if code >= 500 %}is-danger{% else %}is-warning{% endif %}">
-            <div class="message-header">
-              <p>Error {{ code }}</p>
-            </div>
-            <div class="message-body">
-              <h1 class="title is-4">{{ heading }}</h1>
-              <p class="mb-4">{{ message }}</p>
-              <a class="button is-link" href="/">&larr; Back to timetable</a>
-            </div>
-          </article>
-        </div>
+{% block title %}{{ code }} {{ heading }} - UniLeeds{% endblock %}
+
+{% block content %}
+<div class="columns is-centered">
+  <div class="column is-8-tablet is-6-desktop">
+    <article class="message {% if code >= 500 %}is-danger{% else %}is-warning{% endif %}">
+      <div class="message-header">
+        <p>Error {{ code }}</p>
       </div>
-    </div>
-  </main>
-</body>
-</html>
+      <div class="message-body">
+        <h1 class="title is-4">{{ heading }}</h1>
+        <p class="mb-4">{{ message }}</p>
+        <a class="button is-link" href="/">Back to timetable</a>
+      </div>
+    </article>
+  </div>
+</div>
+{% endblock %}
