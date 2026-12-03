@@ -64,7 +64,10 @@ class DetailRoutesTest {
         setup()
         val response = client.get("/item/999")
         assertEquals(HttpStatusCode.NotFound, response.status)
-        assertTrue(response.bodyAsText().contains("Place not found"))
+        val body = response.bodyAsText()
+        assertTrue(body.contains("Place not found"))
+        assertTrue(body.contains("Check the spelling"))
+        assertTrue(body.contains("Find a place"))
     }
 
     @Test
