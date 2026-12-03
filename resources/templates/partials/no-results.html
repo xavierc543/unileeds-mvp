@@ -1,0 +1,6 @@
+{# Shown by the timetable page when a search or filter matches nothing.
+   Needs "noResultsMessage" in the model: InputValidator.noResultsMessage(query, day, type) #}
+<div class="notification is-info is-light" role="status">
+  <p class="has-text-weight-semibold">{{ noResultsMessage }}</p>
+  <p class="mt-2"><a href="/">Clear search and filters</a></p>
+</div>
