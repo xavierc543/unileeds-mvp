@@ -12,7 +12,7 @@ data class ClassSession(
      room: String
 )
 
-fun ReadRow(rows: String): ClassSession{
+fun ReadRow(rows: String): ClassSession?{
      row = rows.split(",").map {it.trim()}
     if (row.size < 9){    
         return null
@@ -33,3 +33,4 @@ fun ReadRow(rows: String): ClassSession{
         room = row[8]
     )
 }
+
