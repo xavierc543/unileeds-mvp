@@ -1,26 +1,26 @@
 package uk.ac.leeds
 
 data class ClassSession(
-     id
-     day
-     start
-     end
-     code
-     name
-     type
-     building
-     room: String
+    val id: String,
+    val day: String,
+    val start: String,
+    val end: String,
+    val code: String,
+    val name: String,
+    val type: String,
+    val building: String,
+    val room: String
 )
 
-fun ReadRow(rows: String): ClassSession?{
-     row = rows.split(",").map {it.trim()}
-    if (row.size < 9){    
+fun readRow(line: String): ClassSession? {
+    val row = line.split(",").map { it.trim() }
+    if (row.size < 9) {
         return null
     }
-    if (row[0].isblank()){
+    if (row[0].isBlank()) {
         return null
     }
-    
+
     return ClassSession(
         id = row[0],
         day = row[1],
@@ -33,4 +33,3 @@ fun ReadRow(rows: String): ClassSession?{
         room = row[8]
     )
 }
-
