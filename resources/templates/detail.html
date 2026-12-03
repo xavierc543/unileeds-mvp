@@ -46,6 +46,10 @@
 {% else %}
   <h1 class="title">Place not found</h1>
   <p class="subtitle">We could not find that place. It may have been removed, or the link may be wrong.</p>
-  <a class="button is-accent" href="/">&larr; Back to search</a>
+  <p class="mb-4">Check the spelling and try again.</p>
+  <div class="buttons">
+    <a class="button is-accent" href="/">Find a place</a>
+    <a class="button" href="/">&larr; Back to search</a>
+  </div>
 {% endif %}
 {% endblock %}
