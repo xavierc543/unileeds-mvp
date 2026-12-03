@@ -1,0 +1,17 @@
+
+product: jvm/app
+
+dependencies:
+  - $ktor.server.config.yaml
+  - $ktor.server.core
+  - $ktor.server.netty
+  - $ktor.server.pebble
+  - $ktor.server.statusPages
+  - $libs.logback.classic
+
+test-dependencies:
+  - $ktor.server.testHost
+
+settings:
+  ktor: enabled
+
