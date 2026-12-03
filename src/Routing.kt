@@ -10,7 +10,7 @@ import io.ktor.server.http.content.*
 fun Application.configureRouting() {
     routing {
         get("/") {
-            call.respondText("Hello, World!")
+            PebbleContent("pebble-index.html", ...)
         }
         get("/pebble-index") {
             val sampleUser = PebbleUser(1, "John")
