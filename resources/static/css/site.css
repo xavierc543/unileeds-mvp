@@ -11,7 +11,8 @@ a { color: var(--c-accent1); }
 
 .navbar, .navbar-menu { background: var(--c-text); }
 .navbar-item, .navbar-link { color: var(--c-bg); }
-a.navbar-item:hover, a.navbar-item.is-active, a.navbar-item:focus-visible {
+.navbar-menu a.navbar-item:hover, .navbar-menu a.navbar-item:focus, .navbar-menu a.navbar-item:focus-within,
+.navbar-menu a.navbar-item.is-active, .navbar-menu a.navbar-item:focus-visible {
   background: var(--c-accent1); color: #fff;
 }
 .navbar-burger { color: var(--c-bg); }
