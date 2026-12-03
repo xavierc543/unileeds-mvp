@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block title %}{% if found %}{{ item.name }} &ndash; {% endif %}UniLeeds{% endblock %}
+
+{% block content %}
+{% if found %}
+  <nav class="breadcrumb" aria-label="breadcrumbs">
+    <ul>
+      <li><a href="/">Find a place</a></li>
+      <li class="is-active"><a href="#" aria-current="page">{{ item.name }}</a></li>
+    </ul>
+  </nav>
+
+  <div class="columns">
+    <div class="column is-5">
+      <figure class="image is-4by3">
+        <img src="/static/images/{{ item.image | default('placeholder.svg') }}" alt="{{ item.name }}">
+      </figure>
+    </div>
+    <div class="column is-7">
+      <h1 class="title">{{ item.name }}</h1>
+      {% if item.type %}
+        <p class="subtitle"><span class="tag is-place-type">{{ item.type }}</span></p>
+      {% endif %}
+
+      {% if item.building %}
+        <p class="mb-2">
+          <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+          <strong>Where:</strong> {{ item.building }}
+        </p>
+      {% endif %}
+      {% if item.openingHours %}
+        <p class="mb-4">
+          <span class="material-symbols-outlined" aria-hidden="true">schedule</span>
+          <strong>Opening hours:</strong> {{ item.openingHours }}
+        </p>
+      {% endif %}
+
+      {% if item.description %}
+        <div class="content"><p>{{ item.description }}</p></div>
+      {% endif %}
+
+      <a class="button is-accent" href="/">&larr; Back to search</a>
+    </div>
+  </div>
+{% else %}
+  <h1 class="title">Place not found</h1>
+  <p class="subtitle">We could not find that place. It may have been removed, or the link may be wrong.</p>
+  <a class="button is-accent" href="/">&larr; Back to search</a>
+{% endif %}
+{% endblock %}

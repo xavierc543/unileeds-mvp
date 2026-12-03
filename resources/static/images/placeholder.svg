@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Placeholder image">
+  <rect width="400" height="300" fill="#E6E2D8"/>
+  <g fill="#00594F">
+    <rect x="130" y="110" width="140" height="110"/>
+    <polygon points="120,110 200,60 280,110"/>
+  </g>
+  <g fill="#F7F5F0">
+    <rect x="150" y="130" width="25" height="25"/><rect x="187" y="130" width="25" height="25"/><rect x="224" y="130" width="25" height="25"/>
+    <rect x="187" y="175" width="26" height="45"/>
+  </g>
+</svg>
